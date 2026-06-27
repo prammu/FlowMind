@@ -1,0 +1,72 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px;
+    background:linear-gradient(-45deg,#6a11cb,#2575fc,#8E2DE2,#4A00E0);
+    background-size:400% 400%;
+    animation:bgAnimation 15s ease infinite;
+}
+
+@keyframes bgAnimation{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+#root{
+    width:100%;
+    display:flex;
+    justify-content:center;
+}
+
+.App{
+    width:900px;
+    max-width:95%;
+    background:rgba(255,255,255,.18);
+    backdrop-filter:blur(25px);
+    border-radius:30px;
+    border:1px solid rgba(255,255,255,.25);
+    padding:40px;
+    box-shadow:
+        0 20px 45px rgba(0,0,0,.25),
+        inset 0 0 1px rgba(255,255,255,.3);
+}
+
+/* Strike-through completed task */
+.completed .task-info span,
+.completed span{
+    text-decoration: line-through;
+    text-decoration-thickness:2px;
+    text-decoration-color:#27ae60;
+    color:#888;
+}
+
+/* Optional: completed task background */
+.completed{
+    background:#eefdf5;
+    border-left:6px solid #27ae60;
+}
+
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#7b61ff;
+    border-radius:10px;
+}
